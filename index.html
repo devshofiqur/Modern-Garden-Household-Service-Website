@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GreenNest – Premium Garden & Household Services. Book professional cleaning, garden maintenance, and home repair services online." />
+  <meta name="keywords" content="garden services, household cleaning, booking, lawn maintenance, window cleaning, carpet cleaning" />
+  <title>GreenNest | Premium Garden & Household Services</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Flatpickr (date/time picker) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" />
+
+  <!-- Select2 -->
+  <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#home">
+    <img 
+        src="https://i.ibb.co.com/8DjNG02p/Logo-green-Nest.png" 
+        alt="GreenNest Logo"
+        class="logo-img">
+    </a>
+
+
+    <!-- <a class="navbar-brand" href="#home">
+      <span class="brand-icon">🌿</span>
+      <span class="brand-text">GreenNest</span>
+    </a> -->
+    <div class="d-flex align-items-center gap-3 ms-auto order-lg-last">
+      <!-- Language Switcher -->
+      <div class="lang-switcher dropdown">
+        <button class="btn btn-sm lang-btn dropdown-toggle" data-bs-toggle="dropdown">
+          <span id="currentLangFlag">🇬🇧</span> <span id="currentLangName">EN</span>
+        </button>
+        <ul class="dropdown-menu dropdown-menu-end">
+          <li><a class="dropdown-item lang-option" href="#" data-lang="en">🇬🇧 English</a></li>
+          <li><a class="dropdown-item lang-option" href="#" data-lang="fr">🇫🇷 Français</a></li>
+          <li><a class="dropdown-item lang-option" href="#" data-lang="de">🇩🇪 Deutsch</a></li>
+          <li><a class="dropdown-item lang-option" href="#" data-lang="bn">🇧🇩 বাংলা</a></li>
+        </ul>
+      </div>
+      <!-- Theme Toggle -->
+      <button class="theme-toggle" id="themeToggle" title="Toggle dark/light mode">
+        <span class="theme-icon">☀️</span>
+      </button>
+      <!-- Login -->
+      <a href="#" class="btn btn-outline-nav d-none d-lg-inline-flex" data-bs-toggle="modal" data-bs-target="#loginModal">
+        <span data-i18n="nav.login">Login</span>
+      </a>
+      <a href="#booking" class="btn btn-nav-cta d-none d-lg-inline-flex">
+        <span data-i18n="nav.book">Book Now</span>
+      </a>
+    </div>
+    <button class="navbar-toggler ms-3" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+      <span class="toggler-bar"></span><span class="toggler-bar"></span><span class="toggler-bar"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMain">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="#home" data-i18n="nav.home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services" data-i18n="nav.services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#booking" data-i18n="nav.booking">Book Online</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials" data-i18n="nav.testimonials">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO SECTION ===== -->
+<section id="home" class="hero-section">
+  <div class="hero-bg">
+    <img src="https://i.ibb.co.com/7ds4s6LN/Chat-GPT-Image-May-19-2026-03-49-59-AM.jpg" alt="Beautiful garden" class="hero-img" />
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="container hero-content">
+    <div class="row align-items-center min-vh-100">
+      <div class="col-lg-7 col-xl-6">
+        <p class="hero-eyebrow" data-i18n="hero.eyebrow">Premium Home & Garden Care</p>
+        <h1 class="hero-title" data-i18n="hero.title">Transform Your<br/><em>Living Space</em></h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">Professional garden and household services tailored to keep your home clean, fresh, and well-maintained all year round. We provide reliable indoor and outdoor solutions including cleaning, lawn care, repairs, waste removal, pressure washing, and regular maintenance services. With flexible weekly, bi-weekly, or monthly bookings, our team delivers quality workmanship, convenience, and trusted customer care designed to make your property look its best.
+</p>
+        <div class="hero-actions">
+          <a href="#booking" class="btn btn-hero-primary" data-i18n="hero.cta1">Book a Service</a>
+          <a href="#services" class="btn btn-hero-secondary" data-i18n="hero.cta2">View Services</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item">
+            <strong>2,400+</strong>
+            <span data-i18n="hero.trust1">Happy Clients</span>
+          </div>
+          <div class="trust-divider"></div>
+          <div class="trust-item">
+            <strong>4.9★</strong>
+            <span data-i18n="hero.trust2">Average Rating</span>
+          </div>
+          <div class="trust-divider"></div>
+          <div class="trust-item">
+            <strong>12yr</strong>
+            <span data-i18n="hero.trust3">Experience</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span data-i18n="hero.scroll">Scroll to explore</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- ===== FEATURES STRIP ===== -->
+<section class="features-strip">
+  <div class="container">
+    <div class="row g-0">
+      <div class="col-6 col-md-3">
+        <div class="feature-card">
+          <div class="feature-emoji">✅</div>
+          <div>
+            <strong data-i18n="feat.f1t">Fully Insured</strong>
+            <p data-i18n="feat.f1d">All teams are vetted & insured</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="feature-card">
+          <div class="feature-emoji">📅</div>
+          <div>
+            <strong data-i18n="feat.f2t">Easy Booking</strong>
+            <p data-i18n="feat.f2d">Book online in under 2 minutes</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="feature-card">
+          <div class="feature-emoji">💬</div>
+          <div>
+            <strong data-i18n="feat.f3t">24/7 Support</strong>
+            <p data-i18n="feat.f3d">We're always here to help</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="feature-card">
+          <div class="feature-emoji">🏆</div>
+          <div>
+            <strong data-i18n="feat.f4t">Satisfaction</strong>
+            <p data-i18n="feat.f4d">100% money-back guarantee</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES SECTION ===== -->
+<section id="services" class="services-section">
+  <div class="container">
+    <div class="section-header text-center">
+      <p class="section-eyebrow" data-i18n="services.eyebrow">What We Offer</p>
+      <h2 class="section-title" data-i18n="services.title">Our Services</h2>
+      <p class="section-subtitle" data-i18n="services.subtitle">From sparkling interiors to lush garden spaces — we cover it all with professional care.</p>
+    </div>
+
+    <!-- Tab Nav -->
+    <div class="services-tabs">
+      <button class="svc-tab active" data-tab="indoor">
+        <span class="tab-emoji">🏠</span>
+        <span data-i18n="services.indoor">Indoor Services</span>
+      </button>
+      <button class="svc-tab" data-tab="outdoor">
+        <span class="tab-emoji">🌳</span>
+        <span data-i18n="services.outdoor">Outdoor Services</span>
+      </button>
+    </div>
+
+    <!-- Indoor Services -->
+    <div class="services-grid tab-content-pane active" id="tab-indoor">
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="window-cleaning">
+            <div class="svc-img-wrap">
+              <img src="https://winducks.com/wp-content/uploads/2023/10/5-advantages-of-professional-window-cleaning.jpg" alt="Window cleaning" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.window">Window Cleaning</h4>
+              <p data-i18n="svc.window.d">Crystal-clear windows inside and out, using streak-free professional solutions.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="carpet-cleaning">
+            <div class="svc-img-wrap">
+              <img src="https://media.angi.com/s3fs-public/carpet-cleaner-removing-dirt.jpg?impolicy=leadImage" alt="Carpet cleaning" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.carpet">Carpet Cleaning</h4>
+              <p data-i18n="svc.carpet.d">Deep extraction cleaning that removes dirt, allergens, and stains effectively.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="general-tidy">
+            <div class="svc-img-wrap">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXHC70Nv-bSsGz_XGg28hz6tQj1OsfUczQwA&s" alt="General tidy" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.tidy">General Tidy Up</h4>
+              <p data-i18n="svc.tidy.d">A thorough top-to-bottom tidy that leaves your home looking and feeling refreshed.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="dust-wipe">
+            <div class="svc-img-wrap">
+              <img src="https://www.marigold.co.uk/medias/Picture22.jpg?context=bWFzdGVyfGltYWdlc3wxMDk2MjB8aW1hZ2UvanBlZ3xhRFZoTDJneVlpODVOelV4TlRFNU9ESXhPRFUwTDFCcFkzUjFjbVV5TWk1cWNHY3xjNTJkZmUxNTRlMzQ0NjFkMWQwYWY1ODE1M2QyMTgzNWUyM2MzZTUyM2ZmNTAwYzQ5YzRiMGUwMmQ3Nzc5MThh" alt="Dust and wipe" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.dust">Dust & Wipe Surfaces</h4>
+              <p data-i18n="svc.dust.d">Walls, skirting boards, and all surfaces — dust-free and sanitised to perfection.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="oven-cleaning">
+            <div class="svc-img-wrap">
+              <img src="https://speedcleanservices.com/wp-content/uploads/2023/10/how-to-deep-clean-your-gas-oven-for-a-spotless-interior.jpg" alt="Oven cleaning" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.oven">Oven Cleaning</h4>
+              <p data-i18n="svc.oven.d">Eco-friendly deep-clean removing grease and grime for a like-new oven finish.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="fridge-cleaning">
+            <div class="svc-img-wrap">
+              <img src="https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?w=600&q=80" alt="Fridge cleaning" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.fridge">Fridge Cleaning</h4>
+              <p data-i18n="svc.fridge.d">Complete interior clean — shelves, drawers, and seals sanitised and odour-free.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="cupboard-cleaning">
+            <div class="svc-img-wrap">
+              <img src="https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=600&q=80" alt="Cupboard cleaning" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.cupboard">Cupboard Cleaning</h4>
+              <p data-i18n="svc.cupboard.d">Inside and outside — every shelf cleared, wiped, and reorganised beautifully.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card featured" data-service="weekly-cleaning">
+            <span class="badge-popular" data-i18n="svc.popular">Most Popular</span>
+            <div class="svc-img-wrap">
+              <img src="https://urbanshinecleaners.co.uk/wp-content/uploads/2025/12/weekly-cleaning-routine.jpg" alt="Weekly cleaning" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.weekly">Weekly Cleaning</h4>
+              <p data-i18n="svc.weekly.d">A regular weekly visit keeping your home consistently clean and comfortable.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="biweekly-cleaning">
+            <div class="svc-img-wrap">
+              <img src="https://custom-maids.co/cdn/shop/articles/featured-image-952949af-6b3b-4a79-813c-cf8ed884d85e.jpg?v=1756652794&width=1100" alt="Bi-weekly cleaning" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.biweekly">Bi-Weekly Cleaning</h4>
+              <p data-i18n="svc.biweekly.d">Fortnightly deep cleans keeping standards high without disrupting your schedule.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="monthly-cleaning">
+            <div class="svc-img-wrap">
+              <img src="https://joyofcleaning.com/wp-content/uploads/2025/01/Dev-Page-Header-Image-1.png.webp" alt="Monthly cleaning" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.monthly">Monthly Cleaning</h4>
+              <p data-i18n="svc.monthly.d">A comprehensive monthly refresh for those who prefer occasional professional help.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Outdoor Services -->
+    <div class="services-grid tab-content-pane" id="tab-outdoor">
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="general-tidy-outdoor">
+            <div class="svc-img-wrap">
+              <img src="https://wheeldonbrothers.co.uk/wp-content/uploads/2023/11/wheeldon-worker-2.jpg" alt="Garden tidy" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.gtidy">General Tidy & Waste Removal</h4>
+              <p data-i18n="svc.gtidy.d">Full garden clearance, debris collection, and responsible green waste removal.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="cutback-clear">
+            <div class="svc-img-wrap">
+              <img src="https://custodia.com/wp-content/uploads/2024/08/Professional-Landscaper-Pruning-Garden-Plant.webp" alt="Cutback and clear" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.cutback">Cutback & Clear</h4>
+              <p data-i18n="svc.cutback.d">Overgrown hedges, shrubs, and trees shaped and cleared to restore your garden.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card featured" data-service="garden-weekly">
+            <span class="badge-popular" data-i18n="svc.popular">Most Popular</span>
+            <div class="svc-img-wrap">
+              <img src="https://newcastleyardmaintenance.au/wp-content/uploads/2024/11/Female-farmer-1024x683.jpg" alt="Weekly garden maintenance" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.gweekly">Garden Maintenance Weekly</h4>
+              <p data-i18n="svc.gweekly.d">Weekly visits keeping lawns trimmed, borders neat, and your garden pristine.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="garden-biweekly">
+            <div class="svc-img-wrap">
+              <img src="https://muellerlandscapeinc.com/wp-content/uploads/2026/01/Garden_Landscape-Service2.webp" alt="Bi-weekly garden" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.gbiweekly">Garden Maintenance Bi-Weekly</h4>
+              <p data-i18n="svc.gbiweekly.d">Fortnightly professional garden care — every corner kept beautifully maintained.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="garden-monthly">
+            <div class="svc-img-wrap">
+              <img src="https://www.picturethisai.com/image-handle/website_cmsname/image/1080/409449875268534272.jpeg?x-oss-process=image/format,webp/quality,q_80&v=1.0" alt="Monthly garden" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.gmonthly">Garden Maintenance Monthly</h4>
+              <p data-i18n="svc.gmonthly.d">Monthly scheduled care ensuring seasonal upkeep is always under control.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="lawn-maintenance">
+            <div class="svc-img-wrap">
+              <img src="https://www.lovethegarden.com/sites/default/files/styles/large/public/content/articles/UK_advice-lawn-care-tools-essential-tools-lawn-maintenance_main.jpg?itok=XmW6Qt5X" alt="Lawn maintenance" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.lawn">Lawn Maintenance</h4>
+              <p data-i18n="svc.lawn.d">Mowing, edging, aeration, and feeding for a healthy, lush lawn year-round.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="fence-work">
+            <div class="svc-img-wrap">
+              <img src="https://thumbs.dreamstime.com/b/handyman-home-repair-projects-4922353.jpg" alt="Fence work" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.fence">Fence Work</h4>
+              <p data-i18n="svc.fence.d">Repair, replacement, staining, and new fence installation by skilled tradesmen.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="general-repairs">
+            <div class="svc-img-wrap">
+              <img src="https://id.org.za/wp-content/uploads/2025/06/Outdoor-Handyman-Services-Prices.jpeg" alt="General repairs" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.repairs">General Repairs</h4>
+              <p data-i18n="svc.repairs.d">Handyman repairs around the home and garden — gutters, gates, fixtures, and more.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="regrout">
+            <div class="svc-img-wrap">
+              <img src="https://www.ocregister.com/wp-content/uploads/migration/o8s/o8sims-b88681049z.120160614185222000g4ffpfgk.10.jpg?w=535" alt="Regrout" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.regrout">Regrout</h4>
+              <p data-i18n="svc.regrout.d">Tile regrouting in bathrooms, kitchens, patios — fresh, clean, and watertight.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4" data-aos>
+          <div class="service-card" data-service="jet-washing">
+            <div class="svc-img-wrap">
+              <img src="https://www.surfacetec.co.uk/wp-content/uploads/2020/03/pressure-washing-1.jpg" alt="Jet washing" />
+            </div>
+            <div class="svc-body">
+              <h4 data-i18n="svc.jet">Jet Washing</h4>
+              <p data-i18n="svc.jet.d">High-pressure jet washing for driveways, patios, decking, and exterior walls.</p>
+              <a href="#booking" class="btn btn-svc" data-i18n="svc.book">Book This</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY US SECTION ===== -->
+<section class="why-section">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="why-img-collage">
+          <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?w=800&q=80" alt="Garden care" class="why-img-main" />
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80" alt="Interior cleaning" class="why-img-secondary" />
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <p class="section-eyebrow" data-i18n="why.eyebrow">Why Choose GreenNest</p>
+        <h2 class="section-title" data-i18n="why.title">Excellence in Every Detail</h2>
+        <p class="section-subtitle" data-i18n="why.subtitle">We combine horticultural expertise with meticulous household care, delivering a seamlessly professional service that truly transforms your space.</p>
+        <div class="why-points">
+          <div class="why-point">
+            <div class="wp-icon">🌱</div>
+            <div>
+              <strong data-i18n="why.p1t">Eco-Friendly Products</strong>
+              <p data-i18n="why.p1d">All cleaning products are biodegradable and safe for your family and pets.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="wp-icon">🔐</div>
+            <div>
+              <strong data-i18n="why.p2t">Fully DBS Checked</strong>
+              <p data-i18n="why.p2d">Every team member is background-checked, insured, and professionally trained.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="wp-icon">⏰</div>
+            <div>
+              <strong data-i18n="why.p3t">Always On Time</strong>
+              <p data-i18n="why.p3d">We respect your schedule — 98% of our bookings start on time, every time.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="wp-icon">💳</div>
+            <div>
+              <strong data-i18n="why.p4t">Flexible Scheduling</strong>
+              <p data-i18n="why.p4d">Early mornings, evenings, weekends — we work around your life.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BOOKING SECTION ===== -->
+<section id="booking" class="booking-section">
+  <div class="booking-bg">
+    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&q=80" alt="Booking background" />
+    <div class="booking-overlay"></div>
+  </div>
+  <div class="container">
+    <div class="section-header text-center text-white mb-5">
+      <p class="section-eyebrow light" data-i18n="booking.eyebrow">Ready to get started?</p>
+      <h2 class="section-title text-white" data-i18n="booking.title">Book Your Service</h2>
+      <p class="section-subtitle light" data-i18n="booking.subtitle">Fill in the form below and we'll confirm your booking within 30 minutes.</p>
+    </div>
+    <div class="booking-card">
+      <form id="bookingForm" novalidate>
+        <div class="row g-4">
+          <!-- Step 1: Services -->
+          <div class="col-12">
+            <h5 class="form-section-title" data-i18n="booking.step1">1. Select Services</h5>
+          </div>
+          <div class="col-12">
+            <label class="form-label" data-i18n="booking.services">Services Required *</label>
+            <select class="form-control select2-multi" id="serviceSelect" name="services[]" multiple required>
+              <optgroup label="🏠 Indoor / Household Services">
+                <option value="window-cleaning" data-i18n-opt="svc.window">Window Cleaning</option>
+                <option value="carpet-cleaning" data-i18n-opt="svc.carpet">Carpet Cleaning</option>
+                <option value="general-tidy" data-i18n-opt="svc.tidy">General Tidy Up</option>
+                <option value="dust-wipe" data-i18n-opt="svc.dust">Dust & Wipe Surfaces</option>
+                <option value="oven-cleaning" data-i18n-opt="svc.oven">Oven Cleaning</option>
+                <option value="fridge-cleaning" data-i18n-opt="svc.fridge">Fridge Cleaning</option>
+                <option value="cupboard-cleaning" data-i18n-opt="svc.cupboard">Cupboard Cleaning</option>
+                <option value="weekly-cleaning" data-i18n-opt="svc.weekly">Weekly Cleaning</option>
+                <option value="biweekly-cleaning" data-i18n-opt="svc.biweekly">Bi-Weekly Cleaning</option>
+                <option value="monthly-cleaning" data-i18n-opt="svc.monthly">Monthly Cleaning</option>
+              </optgroup>
+              <optgroup label="🌳 Outdoor / Garden Services">
+                <option value="general-tidy-outdoor" data-i18n-opt="svc.gtidy">General Tidy & Waste Removal</option>
+                <option value="cutback-clear" data-i18n-opt="svc.cutback">Cutback & Clear</option>
+                <option value="garden-weekly" data-i18n-opt="svc.gweekly">Garden Maintenance Weekly</option>
+                <option value="garden-biweekly" data-i18n-opt="svc.gbiweekly">Garden Maintenance Bi-Weekly</option>
+                <option value="garden-monthly" data-i18n-opt="svc.gmonthly">Garden Maintenance Monthly</option>
+                <option value="lawn-maintenance" data-i18n-opt="svc.lawn">Lawn Maintenance</option>
+                <option value="fence-work" data-i18n-opt="svc.fence">Fence Work</option>
+                <option value="general-repairs" data-i18n-opt="svc.repairs">General Repairs</option>
+                <option value="regrout" data-i18n-opt="svc.regrout">Regrout</option>
+                <option value="jet-washing" data-i18n-opt="svc.jet">Jet Washing</option>
+              </optgroup>
+            </select>
+          </div>
+
+          <!-- Step 2: Date & Time -->
+          <div class="col-12 mt-3">
+            <h5 class="form-section-title" data-i18n="booking.step2">2. Choose Date & Time</h5>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" data-i18n="booking.date">Preferred Date *</label>
+            <input type="text" class="form-control" id="datePicker" name="date" placeholder="Select date" required readonly />
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" data-i18n="booking.time">Preferred Time *</label>
+            <select class="form-control" id="timeSelect" name="time" required>
+              <option value="">-- Select time --</option>
+              <option value="07:00">07:00 AM – Early Bird</option>
+              <option value="08:00">08:00 AM</option>
+              <option value="09:00">09:00 AM</option>
+              <option value="10:00">10:00 AM</option>
+              <option value="11:00">11:00 AM</option>
+              <option value="12:00">12:00 PM – Midday</option>
+              <option value="13:00">01:00 PM</option>
+              <option value="14:00">02:00 PM</option>
+              <option value="15:00">03:00 PM</option>
+              <option value="16:00">04:00 PM</option>
+              <option value="17:00">05:00 PM</option>
+              <option value="18:00">06:00 PM – Evening</option>
+            </select>
+          </div>
+
+          <!-- Step 3: Contact -->
+          <div class="col-12 mt-3">
+            <h5 class="form-section-title" data-i18n="booking.step3">3. Your Contact Details</h5>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" data-i18n="booking.fname">First Name *</label>
+            <input type="text" class="form-control" name="first_name" placeholder="John" required />
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" data-i18n="booking.lname">Last Name *</label>
+            <input type="text" class="form-control" name="last_name" placeholder="Smith" required />
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" data-i18n="booking.email">Email Address *</label>
+            <input type="email" class="form-control" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" data-i18n="booking.phone">Phone Number *</label>
+            <input type="tel" class="form-control" name="phone" placeholder="+44 7700 900000" required />
+          </div>
+          <div class="col-12">
+            <label class="form-label" data-i18n="booking.address">Property Address *</label>
+            <input type="text" class="form-control" name="address" placeholder="123 High Street, London, EC1A 1BB" required />
+          </div>
+
+          <!-- Step 4: Details -->
+          <div class="col-12 mt-3">
+            <h5 class="form-section-title" data-i18n="booking.step4">4. Additional Details</h5>
+          </div>
+          <div class="col-12">
+            <label class="form-label" data-i18n="booking.extra">Additional Job Request</label>
+            <input type="text" class="form-control" name="extra_job" placeholder="e.g. Socket change, light fixture, lock repair..." />
+          </div>
+          <div class="col-12">
+            <label class="form-label" data-i18n="booking.notes">Notes / Special Instructions</label>
+            <textarea class="form-control" name="notes" rows="4" placeholder="Any additional information, access instructions, or special requirements..."></textarea>
+          </div>
+
+          <!-- Account Option -->
+          <div class="col-12">
+            <div class="account-option-box">
+              <input type="checkbox" id="createAccount" name="create_account" class="form-check-input" />
+              <label for="createAccount" data-i18n="booking.createAccount">Create an account to track your bookings and manage appointments</label>
+            </div>
+            <div id="accountFields" style="display:none;" class="row g-3 mt-2">
+              <div class="col-md-6">
+                <label class="form-label" data-i18n="booking.password">Password</label>
+                <input type="password" class="form-control" name="password" placeholder="Minimum 8 characters" />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" data-i18n="booking.confirmPassword">Confirm Password</label>
+                <input type="password" class="form-control" name="password_confirm" placeholder="Repeat password" />
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="agreeTerms" required />
+              <label class="form-check-label" for="agreeTerms" data-i18n="booking.terms">I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a></label>
+            </div>
+          </div>
+
+          <div class="col-12 text-center">
+            <button type="submit" class="btn btn-booking-submit" id="submitBooking">
+              <span class="submit-text" data-i18n="booking.submit">Confirm Booking</span>
+              <span class="submit-loader" style="display:none">Processing...</span>
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section id="testimonials" class="testimonials-section">
+  <div class="container">
+    <div class="section-header text-center">
+      <p class="section-eyebrow" data-i18n="test.eyebrow">What Our Clients Say</p>
+      <h2 class="section-title" data-i18n="test.title">Trusted by Thousands</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote" data-i18n="test.q1">"GreenNest transformed our garden completely. The team was punctual, professional, and our lawn has never looked better. Absolutely thrilled with the result!"</p>
+          <div class="test-author">
+            <img src="https://framerusercontent.com/images/f0S76LQJa5TZlvAo72TMzRKN3M.webp?width=1000&height=1000" alt="Sarah M" />
+            <div>
+              <strong>Sarah Mitchell</strong>
+              <span data-i18n="test.l1">London, UK</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial-card featured-test">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote" data-i18n="test.q2">"Booking was incredibly easy. Within minutes I had a confirmation, and the cleaning team arrived exactly on time. The house sparkled — outstanding service!"</p>
+          <div class="test-author">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSln8WjVvRqbuRW4sSUcaTEBXTiVSCyERo3CQ&s" alt="James T" />
+            <div>
+              <strong>James Thompson</strong>
+              <span data-i18n="test.l2">Manchester, UK</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote" data-i18n="test.q3">"The oven and fridge cleaning was exceptional. I've tried other companies but GreenNest is on another level. Will definitely be booking the weekly service from now on!"</p>
+          <div class="test-author">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaBErGcVNfkIuU-jEu1j7GVL8r6lN5gYVRxw&s" alt="Emma R" />
+            <div>
+              <strong>Emma Reynolds</strong>
+              <span data-i18n="test.l3">Birmingham, UK</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT SECTION ===== -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-5">
+        <p class="section-eyebrow" data-i18n="contact.eyebrow">Get in Touch</p>
+        <h2 class="section-title" data-i18n="contact.title">Let's Talk</h2>
+        <p class="section-subtitle" data-i18n="contact.subtitle">Have questions or need a custom quote? Our friendly team is here to help.</p>
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="ci-icon">📍</span>
+            <div>
+              <strong data-i18n="contact.addr">Address</strong>
+              <p>12 Garden Lane, London, SW1A 2AA</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">📞</span>
+            <div>
+              <strong data-i18n="contact.phone">Phone</strong>
+              <p><a href="tel:+442071234567">+44 (0)20 7123 4567</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">📧</span>
+            <div>
+              <strong data-i18n="contact.email">Email</strong>
+              <p><a href="mailto:hello@greennest.co.uk">hello@greennest.co.uk</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">🕐</span>
+            <div>
+              <strong data-i18n="contact.hours">Working Hours</strong>
+              <p data-i18n="contact.hoursd">Mon–Sat: 7:00 AM – 7:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="contact-form-card">
+          <form id="contactForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <input type="text" class="form-control" placeholder="Your Name" name="name" required />
+              </div>
+              <div class="col-md-6">
+                <input type="email" class="form-control" placeholder="Email Address" name="email" required />
+              </div>
+              <div class="col-12">
+                <input type="text" class="form-control" placeholder="Subject" name="subject" required />
+              </div>
+              <div class="col-12">
+                <textarea class="form-control" rows="5" placeholder="Your message..." name="message" required></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-contact-submit" data-i18n="contact.send">Send Message</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="main-footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <div class="footer-brand">
+            <a class="navbar-brand d-flex align-items-center" href="#home">
+        <img src="https://i.ibb.co.com/s9MvPv6B/Logo-green-Nes-2t-copy.png" 
+        alt="GreenNest Logo"class="logo-img">
+        </a>
+
+            <!-- <span class="brand-icon">🌿</span> <span class="brand-text">GreenNest</span> -->
+          </div>
+          <p class="footer-about" data-i18n="footer.about">Premium garden and household services delivered by passionate professionals. Transforming your space, improving your life.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn">f</a>
+            <a href="#" class="social-btn">in</a>
+            <a href="#" class="social-btn">ig</a>
+            <a href="#" class="social-btn">tw</a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading" data-i18n="footer.indoor">Indoor Services</h6>
+          <ul class="footer-links">
+            <li><a href="#booking" data-i18n="svc.window">Window Cleaning</a></li>
+            <li><a href="#booking" data-i18n="svc.carpet">Carpet Cleaning</a></li>
+            <li><a href="#booking" data-i18n="svc.oven">Oven Cleaning</a></li>
+            <li><a href="#booking" data-i18n="svc.weekly">Weekly Cleaning</a></li>
+            <li><a href="#booking" data-i18n="svc.fridge">Fridge Cleaning</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading" data-i18n="footer.outdoor">Outdoor Services</h6>
+          <ul class="footer-links">
+            <li><a href="#booking" data-i18n="svc.lawn">Lawn Maintenance</a></li>
+            <li><a href="#booking" data-i18n="svc.jet">Jet Washing</a></li>
+            <li><a href="#booking" data-i18n="svc.fence">Fence Work</a></li>
+            <li><a href="#booking" data-i18n="svc.cutback">Cutback & Clear</a></li>
+            <li><a href="#booking" data-i18n="svc.repairs">General Repairs</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading" data-i18n="footer.company">Company</h6>
+          <ul class="footer-links">
+            <li><a href="#" data-i18n="footer.about2">About Us</a></li>
+            <li><a href="#testimonials" data-i18n="nav.testimonials">Reviews</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+            <li><a href="#" data-i18n="footer.careers">Careers</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading" data-i18n="footer.legal">Legal</h6>
+          <ul class="footer-links">
+            <li><a href="#" data-i18n="footer.privacy">Privacy Policy</a></li>
+            <li><a href="#" data-i18n="footer.terms">Terms of Service</a></li>
+            <li><a href="#" data-i18n="footer.cookies">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p data-i18n="footer.copy">&copy; 2026 Dev-Shofiqur | All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== BACK TO TOP ===== -->
+<button class="back-to-top" id="backToTop" title="Back to top">
+  <span>↑</span>
+</button>
+
+<!-- ===== SUCCESS MODAL ===== -->
+<div class="modal fade" id="successModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content booking-success-modal">
+      <div class="modal-body text-center py-5">
+        <div class="success-icon">✅</div>
+        <h3 data-i18n="modal.success.title">Booking Confirmed!</h3>
+        <p data-i18n="modal.success.msg">Thank you! Your booking request has been received. We'll send a confirmation email shortly and contact you to finalise the details.</p>
+        <button class="btn btn-svc mt-3" data-bs-dismiss="modal" data-i18n="modal.success.close">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== LOGIN MODAL ===== -->
+<div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content login-modal">
+      <div class="modal-header border-0">
+        <h5 class="modal-title" data-i18n="login.title">My Account</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body px-4 pb-4">
+        <ul class="nav nav-tabs mb-4" id="authTabs">
+          <li class="nav-item"><a class="nav-link active" data-bs-toggle="tab" href="#loginTab" data-i18n="login.tab">Login</a></li>
+          <li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#registerTab" data-i18n="register.tab">Register</a></li>
+        </ul>
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="loginTab">
+            <form id="loginForm">
+              <div class="mb-3">
+                <input type="email" class="form-control" placeholder="Email" required />
+              </div>
+              <div class="mb-3">
+                <input type="password" class="form-control" placeholder="Password" required />
+              </div>
+              <button type="submit" class="btn btn-svc w-100" data-i18n="login.submit">Sign In</button>
+              <p class="text-center mt-3"><a href="#" data-i18n="login.forgot">Forgot password?</a></p>
+            </form>
+          </div>
+          <div class="tab-pane fade" id="registerTab">
+            <form id="registerForm">
+              <div class="mb-3">
+                <input type="text" class="form-control" placeholder="Full Name" required />
+              </div>
+              <div class="mb-3">
+                <input type="email" class="form-control" placeholder="Email" required />
+              </div>
+              <div class="mb-3">
+                <input type="password" class="form-control" placeholder="Password" required />
+              </div>
+              <button type="submit" class="btn btn-svc w-100" data-i18n="register.submit">Create Account</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
